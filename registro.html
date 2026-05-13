@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - GlobalImport S.A.</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/logo.png" alt="GlobalImport S.A. Logo">
+                <span>GlobalImport S.A.</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="registro.html" class="active">Registro</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Registro</h1>
+        <form action="#" method="post">
+            <section class="form-section">
+                <h2>Sección A — Datos Personales</h2>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Nombre completo: <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dob">Fecha de nacimiento: <span class="required">*</span></label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="rut">Rut / Número de documento: <span class="required">*</span></label>
+                        <input type="text" id="rut" name="rut" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="gender">Género: <span class="required">*</span></label>
+                        <select id="gender" name="gender" required>
+                            <option value="">Seleccione</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="femenino">Femenino</option>
+                            <option value="no-binario">No binario</option>
+                            <option value="prefiero-no-decir">Prefiero no decir</option>
+                        </select>
+                    </div>
+                </div>
+                <label for="nationality">Nacionalidad: <span class="required">*</span></label>
+                <select id="nationality" name="nationality" required>
+                    <option value="">Seleccione</option>
+                    <option value="chile">Chile</option>
+                    <option value="argentina">Argentina</option>
+                    <option value="peru">Perú</option>
+                    <option value="colombia">Colombia</option>
+                    <option value="mexico">México</option>
+                    <option value="españa">España</option>
+                    <option value="eeuu">Estados Unidos</option>
+                    <option value="brasil">Brasil</option>
+                    <option value="uruguay">Uruguay</option>
+                    <option value="ecuador">Ecuador</option>
+                </select>
+            </section>
+
+            <section class="form-section">
+                <h2>Sección B — Datos de Contacto y Acceso</h2>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Correo electrónico: <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-email">Confirmar correo electrónico: <span class="required">*</span></label>
+                        <input type="email" id="confirm-email" name="confirm-email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="password">Contraseña: <span class="required">*</span></label>
+                        <input type="password" id="password" name="password" required>
+                        <div id="password-strength">Fuerza de la contraseña: <span id="strength-text">Débil</span></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-password">Confirmar contraseña: <span class="required">*</span></label>
+                        <input type="password" id="confirm-password" name="confirm-password" required>
+                    </div>
+                </div>
+                <label for="phone">Teléfono: <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="+56 9 1234 5678" required>
+            </section>
+
+            <section class="form-section">
+                <h2>Sección C — Dirección de Entrega</h2>
+                <label for="delivery-country">País: <span class="required">*</span></label>
+                <select id="delivery-country" name="delivery-country" required>
+                    <option value="">Seleccione</option>
+                    <option value="chile">Chile</option>
+                    <option value="argentina">Argentina</option>
+                    <option value="peru">Perú</option>
+                    <option value="colombia">Colombia</option>
+                    <option value="mexico">México</option>
+                    <option value="españa">España</option>
+                    <option value="eeuu">Estados Unidos</option>
+                    <option value="brasil">Brasil</option>
+                    <option value="uruguay">Uruguay</option>
+                    <option value="ecuador">Ecuador</option>
+                </select>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="province">Provincia / Estado: <span class="required">*</span></label>
+                        <input type="text" id="province" name="province" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="delivery-city">Ciudad: <span class="required">*</span></label>
+                        <input type="text" id="delivery-city" name="delivery-city" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="street">Calle y número: <span class="required">*</span></label>
+                        <input type="text" id="street" name="street" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="postal-code">Código postal: <span class="required">*</span></label>
+                        <input type="text" id="postal-code" name="postal-code" required>
+                    </div>
+                </div>
+                <label for="floor-dept">Piso y departamento:</label>
+                <input type="text" id="floor-dept" name="floor-dept">
+
+                <label for="reference">Referencia o instrucciones adicionales:</label>
+                <textarea id="reference" name="reference" maxlength="200" rows="3"></textarea>
+            </section>
+
+            <section class="form-section">
+                <h2>Sección D — Preferencias y Términos</h2>
+                <fieldset>
+                    <legend>Categorías de interés:</legend>
+                    <label><input type="checkbox" name="interests" value="electronica"> Electrónica</label>
+                    <label><input type="checkbox" name="interests" value="indumentaria"> Indumentaria</label>
+                    <label><input type="checkbox" name="interests" value="hogar"> Hogar</label>
+                    <label><input type="checkbox" name="interests" value="otros"> Otros</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tipo de cliente: <span class="required">*</span></legend>
+                    <label><input type="radio" name="client-type" value="consumidor-final" required> Consumidor final</label>
+                    <label><input type="radio" name="client-type" value="revendedor"> Revendedor</label>
+                    <label><input type="radio" name="client-type" value="empresa"> Empresa</label>
+                </fieldset>
+
+                <label for="how-found">¿Cómo nos conociste?</label>
+                <select id="how-found" name="how-found">
+                    <option value="">Seleccione</option>
+                    <option value="redes-sociales">Redes sociales</option>
+                    <option value="recomendacion">Recomendación</option>
+                    <option value="busqueda-web">Búsqueda web</option>
+                    <option value="publicidad">Publicidad</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <fieldset>
+                    <legend>Comunicación y Suscripción</legend>
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter"> Suscripción al newsletter
+                    </label>
+                </fieldset>
+
+                <fieldset class="terms-section">
+                    <legend>Términos y Condiciones</legend>
+                    <label for="terms">
+                        <input type="checkbox" id="terms" name="terms" required> Acepto los <a href="#" class="modal-link" data-modal="terminos-modal">Términos y Condiciones</a> <span class="required">*</span>
+                    </label>
+
+                    <label for="privacy">
+                        <input type="checkbox" id="privacy" name="privacy" required> Acepto la <a href="#" class="modal-link" data-modal="privacidad-modal">Política de Privacidad</a> <span class="required">*</span>
+                    </label>
+                </fieldset>
+            </section>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Registrarme</button>
+                <button type="reset" class="btn-secondary">Limpiar formulario</button>
+                <p class="login-link"><a href="login.html">Ya tengo cuenta, iniciar sesión</a></p>
+            </div>
+        </form>
+    </main>
+
+    <!-- Modals for Terms and Privacy Policy -->
+    <div id="terminos-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Términos y Condiciones</h2>
+            <div class="modal-body">
+                <p>Bienvenido a GlobalImport S.A. Estos términos y condiciones rigen el uso de nuestros servicios.</p>
+                <h3>1. Uso Permitido</h3>
+                <p>Usted acepta usar nuestros servicios únicamente para propósitos legales y de acuerdo con estos términos.</p>
+                <h3>2. Responsabilidades del Usuario</h3>
+                <p>Como usuario, es responsable de mantener la confidencialidad de su contraseña y de todas las actividades que ocurran bajo su cuenta.</p>
+                <h3>3. Limitación de Responsabilidad</h3>
+                <p>GlobalImport S.A. no será responsable por daños indirectos, incidentales, especiales o consecuentes que surjan del uso de nuestros servicios.</p>
+                <h3>4. Modificaciones</h3>
+                <p>Nos reservamos el derecho de modificar estos términos en cualquier momento. Los cambios serán efectivos inmediatamente después de su publicación.</p>
+                <h3>5. Ley Aplicable</h3>
+                <p>Estos términos se rigen por las leyes del país donde operamos, sin consideración de conflictos de leyes.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="privacidad-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Política de Privacidad</h2>
+            <div class="modal-body">
+                <p>GlobalImport S.A. está comprometida con la protección de su privacidad.</p>
+                <h3>1. Información que Recopilamos</h3>
+                <p>Recopilamos información personal como nombre, correo electrónico, teléfono y dirección de entrega cuando se registra.</p>
+                <h3>2. Uso de la Información</h3>
+                <p>Utilizamos su información para procesar pedidos, enviarle actualizaciones y mejorar nuestros servicios.</p>
+                <h3>3. Protección de Datos</h3>
+                <p>Implementamos medidas de seguridad para proteger su información personal contra acceso no autorizado.</p>
+                <h3>4. Compartir Información</h3>
+                <p>No compartimos su información personal con terceros sin su consentimiento, excepto cuando sea requerido por ley.</p>
+                <h3>5. Derechos del Usuario</h3>
+                <p>Tiene derecho a acceder, corregir o eliminar sus datos personales. Contáctenos para solicitar cambios.</p>
+                <h3>6. Cambios en la Política</h3>
+                <p>Nos reservamos el derecho de actualizar esta política. Se le notificará sobre cambios significativos.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content success-content">
+            <div class="success-icon">✓</div>
+            <h2>¡Registro Exitoso!</h2>
+            <p class="success-message">Gracias por registrarte en <strong>GlobalImport S.A.</strong></p>
+            <div class="success-details">
+                <p>Te enviaremos un correo de confirmación en breve. Por favor, revisa tu bandeja de entrada.</p>
+                <p>En los próximos pasos podrás acceder a tu cuenta y comenzar a explorar nuestros servicios.</p>
+            </div>
+            <button id="success-btn" class="btn-primary">Aceptar</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 GlobalImport S.A. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
